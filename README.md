@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Hassan 👋
 
-<!--
-**hz605413-dot/hz605413-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | Aspiring Software Developer
+📍 Quetta, Pakistan
+💻 Interested in Web Development, Git & Software Engineering
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+- HTML | CSS | JavaScript
+- Python | Java
+- Git & GitHub
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📜 Certifications
+- Check my certificates here 👉 [Certifications Repo](https://github.com/hz605413-dot/Certifications)
+
+### 📫 Connect With Me
+- GitHub: https://github.com/hz605413-dot
